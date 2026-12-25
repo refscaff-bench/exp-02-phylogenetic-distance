@@ -1,0 +1,27 @@
+class_name	target_species	tier	cohort_flag	n_genomes	n_distinct_species	skani_detected_count	skani_min_ani	skani_med_ani	skani_max_ani	skani_min_af_query	skani_med_af_query	skani_max_af_query	skani_slow_detected_count	skani_slow_med_ani	fastani_detected_count	fastani_min_ani	fastani_med_ani	fastani_max_ani	fastani_min_af	fastani_med_af	fastani_max_af	len_ratio_min	len_ratio_med	len_ratio_max	anti_leakage_violations
+Actinomycetes	Mycobacterium tuberculosis	SAME_SP	true_cross_species	5	1	5	99.83	99.88	99.88	98.30	99.26	99.29	5	99.89	5	99.7768	99.8629	99.8646	98.83	99.03	99.10	1.0143	1.0147	1.0166	0
+Actinomycetes	Mycobacterium tuberculosis	DIFF_SP	true_cross_species	5	5	4	79.80	80.00	80.19	1.25	1.85	3.92	5	77.37	5	78.4474	79.1445	80.4317	36.65	44.44	64.46	1.0994	1.1736	1.2837	0
+Bacilli	Staphylococcus aureus	SAME_SP	true_cross_species	5	1	5	97.46	97.62	99.93	88.75	91.67	96.51	5	97.72	5	97.3689	97.5087	99.8909	88.91	93.50	96.06	0.9617	0.9912	1.0478	0
+Bacilli	Staphylococcus aureus	DIFF_SP	true_cross_species	5	5	3	82.24	83.34	83.78	2.15	3.39	3.51	5	76.74	5	78.7029	79.0097	79.7953	27.08	29.21	40.94	0.9339	0.9871	1.0721	0
+Clostridia	Clostridium perfringens	SAME_SP	true_cross_species	5	1	5	98.26	98.32	98.42	86.47	87.22	87.90	5	98.14	5	97.9644	98.1484	98.1930	88.11	89.37	90.00	0.9969	1.0337	1.0905	0
+Clostridia	Clostridium perfringens	DIFF_SP	true_cross_species	5	5	0	NA	NA	NA	NA	NA	NA	5	76.81	5	76.5536	77.7417	78.5799	6.94	14.05	23.78	0.8660	1.0848	1.1862	0
+Bacteroidia	Bacteroides fragilis	SAME_SP	true_cross_species	5	1	5	98.41	98.52	98.74	76.23	78.49	81.10	5	98.41	5	98.0164	98.3650	98.4658	79.32	80.68	83.90	0.9276	1.0121	1.0352	0
+Bacteroidia	Bacteroides fragilis	DIFF_SP	true_cross_species	5	5	3	82.21	82.31	85.21	1.72	2.25	3.14	5	76.20	5	78.4863	79.1414	80.3108	18.02	20.06	21.47	1.0539	1.1460	1.2855	0
+Flavobacteriia	Elizabethkingia anophelis	SAME_SP	true_cross_species	5	1	5	97.77	98.27	99.68	81.67	84.36	90.33	5	98.25	5	97.6617	98.1802	99.6515	83.48	86.01	90.29	0.9360	0.9882	1.0077	0
+Flavobacteriia	Elizabethkingia anophelis	DIFF_SP	true_cross_species	5	4	5	82.34	91.60	91.65	13.57	68.02	70.77	5	91.61	5	81.7427	91.6679	91.7487	60.65	81.81	84.42	0.9667	1.0241	1.1181	0
+Epsilonproteobacteria	Campylobacter jejuni	SAME_SP	true_cross_species	5	1	5	97.19	97.59	97.91	85.86	87.13	87.52	5	97.68	5	97.0353	97.3907	97.5656	90.27	90.44	90.62	0.9931	1.0309	1.1017	0
+Epsilonproteobacteria	Campylobacter jejuni	DIFF_SP	true_cross_species	5	5	2	82.34	83.23	84.12	2.77	15.66	28.55	5	76.85	5	76.6825	76.8913	83.7135	10.44	13.63	71.68	0.8603	0.9685	1.2765	0
+Chlamydiia	Chlamydia psittaci	SAME_SP	true_cross_species	5	1	5	99.13	99.73	99.97	94.80	99.44	100.00	5	99.78	5	98.8960	99.7143	99.9768	96.92	99.49	99.74	0.9791	0.9959	1.0037	0
+Chlamydiia	Chlamydia psittaci	DIFF_SP	true_cross_species	5	5	3	80.87	83.38	93.09	0.96	33.79	91.67	5	76.63	5	77.7835	78.2282	92.8521	11.54	38.46	95.13	0.9102	0.9338	0.9902	0
+Fusobacteriia	Fusobacterium animalis	SAME_SP	true_cross_species	5	1	5	96.31	96.75	97.84	72.57	73.76	77.71	5	96.92	5	96.1761	96.5462	97.3210	78.97	79.69	81.96	0.9051	1.0195	1.0576	0
+Fusobacteriia	Fusobacterium animalis	DIFF_SP	true_cross_species	5	5	4	84.59	91.16	93.07	22.83	50.88	57.65	5	90.70	5	77.4539	90.3121	92.4606	19.71	67.26	76.22	0.7881	0.9236	1.0108	0
+Mollicutes	Mycoplasmopsis bovis	SAME_SP	true_cross_species	5	1	5	98.56	98.67	99.89	86.38	87.20	94.41	5	98.44	5	98.3907	98.4477	99.8036	83.38	84.59	92.45	1.0124	1.0336	1.0770	0
+Mollicutes	Mycoplasmopsis bovis	DIFF_SP	true_cross_species	5	5	0	NA	NA	NA	NA	NA	NA	5	78.81	5	77.5249	78.0567	78.5761	5.14	6.04	18.73	0.7161	0.9533	1.1370	0
+Alphaproteobacteria	Brucella melitensis	SAME_SP	clonal_genus_control	5	1	5	99.92	99.92	99.92	99.85	99.87	99.88	5	99.91	5	99.8774	99.8784	99.8802	99.36	99.45	99.45	1.0137	1.0142	1.0148	0
+Alphaproteobacteria	Brucella melitensis	DIFF_SP	clonal_genus_control	5	5	5	97.61	99.64	99.77	90.84	98.95	99.23	5	99.68	5	97.5353	99.6205	99.7253	91.54	98.44	98.90	0.9914	1.0035	1.0539	0
+Betaproteobacteria	Bordetella pertussis	SAME_SP	true_cross_species	5	1	5	99.97	99.98	99.98	98.23	99.11	99.17	5	99.98	5	99.9357	99.9422	99.9497	98.90	98.98	99.27	0.9994	1.0008	1.0055	0
+Betaproteobacteria	Bordetella pertussis	DIFF_SP	true_cross_species	5	5	5	81.67	82.40	83.64	3.89	7.86	12.63	5	80.97	5	79.8569	81.7994	82.5132	37.18	51.42	62.67	0.8639	1.0520	1.1708	0
+Gammaproteobacteria	Escherichia coli	SAME_SP	true_cross_species	5	1	5	97.52	98.52	99.09	80.63	84.09	87.85	5	98.48	5	97.2131	98.3330	98.9386	82.16	85.93	89.58	0.9589	1.0278	1.0581	0
+Gammaproteobacteria	Escherichia coli	DIFF_SP	true_cross_species	5	4	5	90.02	91.77	92.76	46.96	53.05	66.06	5	91.24	5	90.0358	91.0228	92.7799	67.19	72.28	75.69	0.8977	0.9288	0.9818	0
+Leptospiria	Leptospira interrogans	SAME_SP	true_cross_species	5	1	5	98.84	99.01	99.16	86.46	87.79	89.96	5	98.96	5	98.6481	98.8542	98.9891	88.06	89.07	90.20	0.9124	0.9365	1.0582	0
+Leptospiria	Leptospira interrogans	DIFF_SP	true_cross_species	5	5	1	90.83	90.83	90.83	53.10	53.10	53.10	5	78.39	5	76.5521	77.0050	90.7013	1.72	2.61	81.05	0.7662	0.7994	0.8657	0

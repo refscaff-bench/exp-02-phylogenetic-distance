@@ -1,0 +1,58 @@
+experiment:
+  id: exp-02
+  title: Phylogenetic Distance Smoke Test
+  description: Paired same-species vs congeneric cross-species scaffolding benchmark (k=5, default parameters).
+
+paths:
+  samples_tsv: /config/smoke_samples.tsv
+  data_root: /data
+  results_dir: /results
+  work_dir: /results/work
+  databases_dir: null
+
+sanitization:
+  allowed_alphabet: ATCGN
+  replace_char: N
+  enforce_unique_headers_for_ragout: true
+
+scaffolders:
+  enabled:
+    - medusa
+    - multicsar
+    - ragout
+
+conditions:
+  - condition_id: K05_DEFAULT
+    panel_top_k: 5
+    medusa_params:
+      distance_estimation: false
+      weighting_w2: false
+      random_rounds: 5
+    multicsar_params:
+      aligner: nuc
+      weighting: false
+    ragout_params:
+      tree_mode: auto_synteny
+      synteny_blocks_schedule:
+        - [5000, 500, 100]
+        - [500, 100, 50]
+      refine: false
+      solid_scaffolds: false
+      repeats: false
+      include_unplaced: true
+    standardization:
+      gap_padding_mode: native
+      fixed_gap_bp: 100
+
+ani:
+  enabled: false
+  method: skani
+  anti_leakage_max_ani: 100.0
+
+mining:
+  enabled: false
+
+execution:
+  threads_per_job: 4
+  scaffolder_timeout_sec: 21600
+  keep_workdirs: false

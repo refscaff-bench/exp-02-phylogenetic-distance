@@ -1,0 +1,14 @@
+class_name	target_species	b1_pool_asm	b1_pool_sp	b1_ge95_sp	b1_ge95_asm	b1_lt95_sp	b1_lt95_asm	b1_90_95_sp	b1_90_95_asm	b1_82_90_sp	b1_82_90_asm	b1_lt82_und_sp	b1_lt82_und_asm	b1_lt95_skani_min	b1_lt95_skani_med	b1_lt95_skani_max	b1_lt95_fa_min	b1_lt95_fa_med	b1_lt95_fa_max	cg_n_scouted	cg_sel_C	cg_sel_D	cg_sel_E	cg_skani_det	cg_skani_af1_det	cg_skani_af15_det	cg_skani_med	cg_slow_det	cg_slow_af1_det	cg_fastani_det	cg_fastani_med	first_tier_ge5_genera	first_tier_ge5_asm
+Actinomycetes	Mycobacterium tuberculosis	159	30	2	5	28	154	0	0	2	8	26	146	79.8	80.35	84.47	78.38	80.28	85.88	10	4	6	0	1	1	0	80.51	10	8	10	77.11	D	C
+Bacilli	Staphylococcus aureus	1110	55	0	0	55	1110	1	1	22	655	32	454	81.88	83.69	90.67	78.48	78.93	90.01	10	5	5	0	0	0	0		10	8	10	79.69	C	C
+Clostridia	Clostridium perfringens	158	25	0	0	25	158	0	0	0	0	25	158				75.34	77.46	78.62	10	5	5	0	0	0	0		10	3	10	78.38	C	C
+Bacteroidia	Bacteroides fragilis	151	27	1	30	26	121	0	0	15	70	11	51	82.21	84.4	89.41	77.9	79.13	80.46	10	1	9	0	1	1	0	95.75	10	5	10	80.02	D	C
+Flavobacteriia	Elizabethkingia anophelis	20	4	0	0	4	20	3	12	1	8	0	0	82.34	90.88	91.65	81.74	90.81	91.75	10	6	4	0	0	0	0		10	5	10	77.12	C	C
+Epsilonproteobacteria	Campylobacter jejuni	396	38	0	0	38	396	0	0	12	259	26	137	80.85	82.34	86.95	76.48	78.41	85.75	10	0	6	4	0	0	0		10	3	10	77.13	D	D
+Chlamydiia	Chlamydia psittaci	419	16	1	1	15	418	2	18	4	12	9	388	80.75	83.38	94.0	77.32	78.23	93.7	2	1	0	1	0	0	0		2	1	2	79.42	none	C
+Fusobacteriia	Fusobacterium animalis	204	15	1	82	14	122	5	80	6	27	3	15	82.27	89.52	93.07	77.45	87.3	93.24	6	3	3	0	0	0	0		6	6	6	76.72	none	C
+Mollicutes	Mycoplasmopsis bovis	145	33	0	0	33	145	0	0	1	11	32	134	84.83	84.83	84.83	76.68	78.03	84.03	5	2	3	0	0	0	0		4	1	5	77.06	none	C
+Alphaproteobacteria	Brucella melitensis	140	9	9	140	0	0	0	0	0	0	0	0							10	1	9	0	0	0	0		10	9	10	76.89	D	D
+Betaproteobacteria	Bordetella pertussis	236	10	3	128	7	108	0	0	4	93	3	15	81.67	82.15	83.64	79.86	81.8	82.51	10	8	2	0	1	1	0	80.66	10	9	10	77.32	C	C
+Gammaproteobacteria	Escherichia coli	174	4	0	0	4	174	4	174	0	0	0	0	90.02	91.38	92.76	90.04	91.09	92.78	10	10	0	0	10	10	1	82.36	10	10	10	80.68	C	C
+Leptospiria	Leptospira interrogans	63	15	0	0	15	63	1	4	1	10	13	49	80.17	80.58	90.83	76.21	78.64	90.7	1	1	0	0	0	0	0		1	0	1	81.96	none	none

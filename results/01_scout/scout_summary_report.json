@@ -1,0 +1,1405 @@
+{
+  "random_seed": 42,
+  "download_stats": {
+    "https_ncbi_ftp": 498,
+    "symlink_exp01": 20
+  },
+  "total_selected": 518,
+  "total_ok": 518,
+  "total_failed": 0,
+  "failed_items": [],
+  "b_fragilis_tier_A": {
+    "total_scouted": 70,
+    "div1_ge95_total": 7,
+    "div2_lt95_total": 63,
+    "reused_20_div1": 4,
+    "reused_20_div2": 16,
+    "new_50_div1": 3,
+    "new_50_div2": 47,
+    "div1_skani_stats": {
+      "n": 7,
+      "min": 98.16,
+      "median": 98.52,
+      "max": 98.89
+    },
+    "div2_skani_stats": {
+      "n": 63,
+      "min": 87.09,
+      "median": 87.43,
+      "max": 87.85
+    },
+    "div1_fastani_stats": {
+      "n": 7,
+      "min": 97.98,
+      "median": 98.36,
+      "max": 98.62
+    },
+    "div2_fastani_stats": {
+      "n": 63,
+      "min": 86.88,
+      "median": 87.08,
+      "max": 87.63
+    },
+    "undetected_skani_count": 0
+  },
+  "edge_species_details": {
+    "Elizabethkingia anophelis": [
+      {
+        "species_taxid": 238,
+        "species_name": "Elizabethkingia meningoseptica",
+        "pool_hq_assemblies": 8,
+        "n_scouted": 8,
+        "skani_ani": {
+          "n": 8,
+          "min": 82.21,
+          "median": 82.35,
+          "max": 82.45
+        },
+        "skani_af_query": {
+          "n": 8,
+          "min": 12.85,
+          "median": 13.55,
+          "max": 13.65
+        },
+        "skani_slow_ani": {
+          "n": 8,
+          "min": 81.52,
+          "median": 81.75,
+          "max": 81.97
+        },
+        "fastani_ani": {
+          "n": 8,
+          "min": 81.74,
+          "median": 81.77,
+          "max": 81.85
+        }
+      },
+      {
+        "species_taxid": 172045,
+        "species_name": "Elizabethkingia miricola",
+        "pool_hq_assemblies": 8,
+        "n_scouted": 8,
+        "skani_ani": {
+          "n": 8,
+          "min": 90.98,
+          "median": 92.21,
+          "max": 92.21
+        },
+        "skani_af_query": {
+          "n": 8,
+          "min": 35.88,
+          "median": 72.42,
+          "max": 72.48
+        },
+        "skani_slow_ani": {
+          "n": 8,
+          "min": 91.65,
+          "median": 92.7,
+          "max": 92.71
+        },
+        "fastani_ani": {
+          "n": 8,
+          "min": 91.29,
+          "median": 92.31,
+          "max": 92.36
+        }
+      },
+      {
+        "species_taxid": 1756149,
+        "species_name": "Elizabethkingia bruuniana",
+        "pool_hq_assemblies": 3,
+        "n_scouted": 3,
+        "skani_ani": {
+          "n": 3,
+          "min": 91.65,
+          "median": 91.65,
+          "max": 91.65
+        },
+        "skani_af_query": {
+          "n": 3,
+          "min": 70.53,
+          "median": 70.61,
+          "max": 70.77
+        },
+        "skani_slow_ani": {
+          "n": 3,
+          "min": 91.56,
+          "median": 91.61,
+          "max": 91.7
+        },
+        "fastani_ani": {
+          "n": 3,
+          "min": 91.61,
+          "median": 91.67,
+          "max": 91.75
+        }
+      },
+      {
+        "species_taxid": 1756150,
+        "species_name": "Elizabethkingia ursingii",
+        "pool_hq_assemblies": 1,
+        "n_scouted": 1,
+        "skani_ani": {
+          "n": 1,
+          "min": 90.16,
+          "median": 90.16,
+          "max": 90.16
+        },
+        "skani_af_query": {
+          "n": 1,
+          "min": 61.44,
+          "median": 61.44,
+          "max": 61.44
+        },
+        "skani_slow_ani": {
+          "n": 1,
+          "min": 90.06,
+          "median": 90.06,
+          "max": 90.06
+        },
+        "fastani_ani": {
+          "n": 1,
+          "min": 89.91,
+          "median": 89.91,
+          "max": 89.91
+        }
+      }
+    ],
+    "Escherichia coli": [
+      {
+        "species_taxid": 208962,
+        "species_name": "Escherichia albertii",
+        "pool_hq_assemblies": 87,
+        "n_scouted": 6,
+        "skani_ani": {
+          "n": 6,
+          "min": 90.02,
+          "median": 90.05,
+          "max": 90.08
+        },
+        "skani_af_query": {
+          "n": 6,
+          "min": 53.05,
+          "median": 55.24,
+          "max": 56.89
+        },
+        "skani_slow_ani": {
+          "n": 6,
+          "min": 89.9,
+          "median": 90.01,
+          "max": 90.2
+        },
+        "fastani_ani": {
+          "n": 6,
+          "min": 90.01,
+          "median": 90.05,
+          "max": 90.2
+        }
+      },
+      {
+        "species_taxid": 564,
+        "species_name": "Escherichia fergusonii",
+        "pool_hq_assemblies": 71,
+        "n_scouted": 7,
+        "skani_ani": {
+          "n": 7,
+          "min": 91.77,
+          "median": 91.97,
+          "max": 92.21
+        },
+        "skani_af_query": {
+          "n": 7,
+          "min": 45.72,
+          "median": 46.53,
+          "max": 47.27
+        },
+        "skani_slow_ani": {
+          "n": 7,
+          "min": 91.06,
+          "median": 91.24,
+          "max": 91.48
+        },
+        "fastani_ani": {
+          "n": 7,
+          "min": 90.96,
+          "median": 91.03,
+          "max": 91.2
+        }
+      },
+      {
+        "species_taxid": 1499973,
+        "species_name": "Escherichia marmotae",
+        "pool_hq_assemblies": 15,
+        "n_scouted": 6,
+        "skani_ani": {
+          "n": 6,
+          "min": 90.79,
+          "median": 91.01,
+          "max": 91.18
+        },
+        "skani_af_query": {
+          "n": 6,
+          "min": 63.24,
+          "median": 63.48,
+          "max": 65.22
+        },
+        "skani_slow_ani": {
+          "n": 6,
+          "min": 90.95,
+          "median": 91.39,
+          "max": 91.71
+        },
+        "fastani_ani": {
+          "n": 6,
+          "min": 91.12,
+          "median": 91.19,
+          "max": 91.41
+        }
+      },
+      {
+        "species_taxid": 2608867,
+        "species_name": "Escherichia ruysiae",
+        "pool_hq_assemblies": 1,
+        "n_scouted": 1,
+        "skani_ani": {
+          "n": 1,
+          "min": 92.76,
+          "median": 92.76,
+          "max": 92.76
+        },
+        "skani_af_query": {
+          "n": 1,
+          "min": 66.06,
+          "median": 66.06,
+          "max": 66.06
+        },
+        "skani_slow_ani": {
+          "n": 1,
+          "min": 93.04,
+          "median": 93.04,
+          "max": 93.04
+        },
+        "fastani_ani": {
+          "n": 1,
+          "min": 92.78,
+          "median": 92.78,
+          "max": 92.78
+        }
+      }
+    ]
+  },
+  "clonal_species_ge95_by_class": {
+    "Mycobacterium tuberculosis": [
+      {
+        "species_taxid": 78331,
+        "species_name": "Mycobacterium canetti",
+        "pool_hq_assemblies": 3,
+        "skani_ani": 99.22,
+        "skani_af_query": 96.46,
+        "fastani_ani": 99.1805
+      },
+      {
+        "species_taxid": 1305738,
+        "species_name": "Mycobacterium orygis",
+        "pool_hq_assemblies": 2,
+        "skani_ani": 99.86,
+        "skani_af_query": 98.12,
+        "fastani_ani": 99.8206
+      }
+    ],
+    "Bacteroides fragilis": [
+      {
+        "species_taxid": 2763023,
+        "species_name": "Bacteroides hominis",
+        "pool_hq_assemblies": 30,
+        "skani_ani": 98.67,
+        "skani_af_query": 82.47,
+        "fastani_ani": 98.4118
+      }
+    ],
+    "Chlamydia psittaci": [
+      {
+        "species_taxid": 344886,
+        "species_name": "Chlamydophila parapsittaci",
+        "pool_hq_assemblies": 1,
+        "skani_ani": 98.9,
+        "skani_af_query": 95.34,
+        "fastani_ani": 98.5131
+      }
+    ],
+    "Fusobacterium animalis": [
+      {
+        "species_taxid": 851,
+        "species_name": "Fusobacterium nucleatum",
+        "pool_hq_assemblies": 82,
+        "skani_ani": 96.58,
+        "skani_af_query": 76.06,
+        "fastani_ani": 96.6728
+      }
+    ],
+    "Brucella melitensis": [
+      {
+        "species_taxid": 235,
+        "species_name": "Brucella abortus",
+        "pool_hq_assemblies": 84,
+        "skani_ani": 99.73,
+        "skani_af_query": 99.23,
+        "fastani_ani": 99.7253
+      },
+      {
+        "species_taxid": 29461,
+        "species_name": "Brucella suis",
+        "pool_hq_assemblies": 33,
+        "skani_ani": 99.7,
+        "skani_af_query": 98.63,
+        "fastani_ani": 99.6369
+      },
+      {
+        "species_taxid": 36855,
+        "species_name": "Brucella canis",
+        "pool_hq_assemblies": 10,
+        "skani_ani": 99.63,
+        "skani_af_query": 98.14,
+        "fastani_ani": 99.6392
+      },
+      {
+        "species_taxid": 120577,
+        "species_name": "Brucella ceti",
+        "pool_hq_assemblies": 5,
+        "skani_ani": 99.64,
+        "skani_af_query": 98.99,
+        "fastani_ani": 99.6205
+      },
+      {
+        "species_taxid": 120576,
+        "species_name": "Brucella pinnipedialis",
+        "pool_hq_assemblies": 3,
+        "skani_ani": 99.77,
+        "skani_af_query": 98.95,
+        "fastani_ani": 99.7042
+      },
+      {
+        "species_taxid": 981386,
+        "species_name": "Brucella vulpis",
+        "pool_hq_assemblies": 2,
+        "skani_ani": 97.8,
+        "skani_af_query": 90.84,
+        "fastani_ani": 97.5496
+      },
+      {
+        "species_taxid": 1218315,
+        "species_name": "Brucella inopinata",
+        "pool_hq_assemblies": 1,
+        "skani_ani": 97.61,
+        "skani_af_query": 91.05,
+        "fastani_ani": 97.5353
+      },
+      {
+        "species_taxid": 444163,
+        "species_name": "Brucella microti",
+        "pool_hq_assemblies": 1,
+        "skani_ani": 99.77,
+        "skani_af_query": 99.04,
+        "fastani_ani": 99.7248
+      },
+      {
+        "species_taxid": 236,
+        "species_name": "Brucella ovis",
+        "pool_hq_assemblies": 1,
+        "skani_ani": 99.59,
+        "skani_af_query": 97.02,
+        "fastani_ani": 99.5426
+      }
+    ],
+    "Bordetella pertussis": [
+      {
+        "species_taxid": 519,
+        "species_name": "Bordetella parapertussis",
+        "pool_hq_assemblies": 92,
+        "skani_ani": 98.79,
+        "skani_af_query": 86.41,
+        "fastani_ani": 98.2637
+      },
+      {
+        "species_taxid": 518,
+        "species_name": "Bordetella bronchiseptica",
+        "pool_hq_assemblies": 35,
+        "skani_ani": 95.43,
+        "skani_af_query": 82.83,
+        "fastani_ani": 95.2876
+      },
+      {
+        "species_taxid": 463024,
+        "species_name": "Bordetella genomosp. 6",
+        "pool_hq_assemblies": 1,
+        "skani_ani": 95.32,
+        "skani_af_query": 83.38,
+        "fastani_ani": 95.1574
+      }
+    ]
+  },
+  "class_summaries": [
+    {
+      "class_name": "Actinomycetes",
+      "target_species": "Mycobacterium tuberculosis",
+      "b1_pool_asm": 159,
+      "b1_pool_sp": 30,
+      "b1_scouted_sp": 30,
+      "b1_ge95_sp": 2,
+      "b1_ge95_asm": 5,
+      "b1_lt95_sp": 28,
+      "b1_lt95_asm": 154,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 2,
+      "b1_82_90_asm": 8,
+      "b1_lt82_und_sp": 26,
+      "b1_lt82_und_asm": 146,
+      "b1_lt95_skani_det": 25,
+      "b1_lt95_skani_af15": 2,
+      "b1_lt95_skani": {
+        "n": 25,
+        "min": 79.8,
+        "median": 80.35,
+        "max": 84.47
+      },
+      "b1_lt95_slow": {
+        "n": 28,
+        "min": 76.1,
+        "median": 79.45,
+        "max": 86.32
+      },
+      "b1_lt95_fastani": {
+        "n": 28,
+        "min": 78.38,
+        "median": 80.28,
+        "max": 85.88
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 4,
+      "cg_sel_D": 6,
+      "cg_sel_E": 0,
+      "cg_skani_det": 1,
+      "cg_skani_af1_det": 1,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 1,
+        "min": 80.51,
+        "median": 80.51,
+        "max": 80.51
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 8,
+      "cg_slow": {
+        "n": 10,
+        "min": 73.27,
+        "median": 73.88,
+        "max": 76.56
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.3,
+        "median": 77.11,
+        "max": 78.72
+      },
+      "tier_C_asm": 183,
+      "tier_C_genera": 4,
+      "tier_D_asm": 184,
+      "tier_D_genera": 12,
+      "tier_E_asm": 770,
+      "tier_E_genera": 114,
+      "tier_F_phylum_asm": 53,
+      "first_tier_ge5_genera": "D",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Bacilli",
+      "target_species": "Staphylococcus aureus",
+      "b1_pool_asm": 1110,
+      "b1_pool_sp": 55,
+      "b1_scouted_sp": 55,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 55,
+      "b1_lt95_asm": 1110,
+      "b1_90_95_sp": 1,
+      "b1_90_95_asm": 1,
+      "b1_82_90_sp": 22,
+      "b1_82_90_asm": 655,
+      "b1_lt82_und_sp": 32,
+      "b1_lt82_und_asm": 454,
+      "b1_lt95_skani_det": 24,
+      "b1_lt95_skani_af15": 3,
+      "b1_lt95_skani": {
+        "n": 24,
+        "min": 81.88,
+        "median": 83.69,
+        "max": 90.67
+      },
+      "b1_lt95_slow": {
+        "n": 55,
+        "min": 74.72,
+        "median": 76.61,
+        "max": 91.15
+      },
+      "b1_lt95_fastani": {
+        "n": 55,
+        "min": 78.48,
+        "median": 78.93,
+        "max": 90.01
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 5,
+      "cg_sel_D": 5,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 8,
+      "cg_slow": {
+        "n": 10,
+        "min": 74.68,
+        "median": 79.09,
+        "max": 82.85
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 78.25,
+        "median": 79.69,
+        "max": 81.37
+      },
+      "tier_C_asm": 153,
+      "tier_C_genera": 5,
+      "tier_D_asm": 1168,
+      "tier_D_genera": 49,
+      "tier_E_asm": 5404,
+      "tier_E_genera": 45,
+      "tier_F_phylum_asm": 893,
+      "first_tier_ge5_genera": "C",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Clostridia",
+      "target_species": "Clostridium perfringens",
+      "b1_pool_asm": 158,
+      "b1_pool_sp": 25,
+      "b1_scouted_sp": 25,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 25,
+      "b1_lt95_asm": 158,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 0,
+      "b1_82_90_asm": 0,
+      "b1_lt82_und_sp": 25,
+      "b1_lt82_und_asm": 158,
+      "b1_lt95_skani_det": 0,
+      "b1_lt95_skani_af15": 0,
+      "b1_lt95_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "b1_lt95_slow": {
+        "n": 25,
+        "min": 74.58,
+        "median": 76.81,
+        "max": 81.1
+      },
+      "b1_lt95_fastani": {
+        "n": 25,
+        "min": 75.34,
+        "median": 77.46,
+        "max": 78.62
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 5,
+      "cg_sel_D": 5,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 3,
+      "cg_slow": {
+        "n": 10,
+        "min": 75.8,
+        "median": 79.25,
+        "max": 84.16
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.0,
+        "median": 78.38,
+        "max": 83.6
+      },
+      "tier_C_asm": 8,
+      "tier_C_genera": 5,
+      "tier_D_asm": 163,
+      "tier_D_genera": 59,
+      "tier_E_asm": 611,
+      "tier_E_genera": 77,
+      "tier_F_phylum_asm": 11559,
+      "first_tier_ge5_genera": "C",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Bacteroidia",
+      "target_species": "Bacteroides fragilis",
+      "b1_pool_asm": 151,
+      "b1_pool_sp": 27,
+      "b1_scouted_sp": 27,
+      "b1_ge95_sp": 1,
+      "b1_ge95_asm": 30,
+      "b1_lt95_sp": 26,
+      "b1_lt95_asm": 121,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 15,
+      "b1_82_90_asm": 70,
+      "b1_lt82_und_sp": 11,
+      "b1_lt82_und_asm": 51,
+      "b1_lt95_skani_det": 15,
+      "b1_lt95_skani_af15": 0,
+      "b1_lt95_skani": {
+        "n": 15,
+        "min": 82.21,
+        "median": 84.4,
+        "max": 89.41
+      },
+      "b1_lt95_slow": {
+        "n": 26,
+        "min": 74.81,
+        "median": 76.34,
+        "max": 77.81
+      },
+      "b1_lt95_fastani": {
+        "n": 26,
+        "min": 77.9,
+        "median": 79.13,
+        "max": 80.46
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 1,
+      "cg_sel_D": 9,
+      "cg_sel_E": 0,
+      "cg_skani_det": 1,
+      "cg_skani_af1_det": 1,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 1,
+        "min": 95.75,
+        "median": 95.75,
+        "max": 95.75
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 5,
+      "cg_slow": {
+        "n": 10,
+        "min": 78.04,
+        "median": 80.72,
+        "max": 96.13
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.99,
+        "median": 80.02,
+        "max": 93.64
+      },
+      "tier_C_asm": 32,
+      "tier_C_genera": 1,
+      "tier_D_asm": 90,
+      "tier_D_genera": 13,
+      "tier_E_asm": 9,
+      "tier_E_genera": 7,
+      "tier_F_phylum_asm": 613,
+      "first_tier_ge5_genera": "D",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Flavobacteriia",
+      "target_species": "Elizabethkingia anophelis",
+      "b1_pool_asm": 20,
+      "b1_pool_sp": 4,
+      "b1_scouted_sp": 4,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 4,
+      "b1_lt95_asm": 20,
+      "b1_90_95_sp": 3,
+      "b1_90_95_asm": 12,
+      "b1_82_90_sp": 1,
+      "b1_82_90_asm": 8,
+      "b1_lt82_und_sp": 0,
+      "b1_lt82_und_asm": 0,
+      "b1_lt95_skani_det": 4,
+      "b1_lt95_skani_af15": 3,
+      "b1_lt95_skani": {
+        "n": 4,
+        "min": 82.34,
+        "median": 90.88,
+        "max": 91.65
+      },
+      "b1_lt95_slow": {
+        "n": 4,
+        "min": 81.52,
+        "median": 90.86,
+        "max": 91.7
+      },
+      "b1_lt95_fastani": {
+        "n": 4,
+        "min": 81.74,
+        "median": 90.81,
+        "max": 91.75
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 6,
+      "cg_sel_D": 4,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 5,
+      "cg_slow": {
+        "n": 10,
+        "min": 74.83,
+        "median": 76.53,
+        "max": 79.79
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.35,
+        "median": 77.12,
+        "max": 78.66
+      },
+      "tier_C_asm": 95,
+      "tier_C_genera": 6,
+      "tier_D_asm": 372,
+      "tier_D_genera": 71,
+      "tier_E_asm": 0,
+      "tier_E_genera": 0,
+      "tier_F_phylum_asm": 467,
+      "first_tier_ge5_genera": "C",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Epsilonproteobacteria",
+      "target_species": "Campylobacter jejuni",
+      "b1_pool_asm": 396,
+      "b1_pool_sp": 38,
+      "b1_scouted_sp": 38,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 38,
+      "b1_lt95_asm": 396,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 12,
+      "b1_82_90_asm": 259,
+      "b1_lt82_und_sp": 26,
+      "b1_lt82_und_asm": 137,
+      "b1_lt95_skani_det": 17,
+      "b1_lt95_skani_af15": 3,
+      "b1_lt95_skani": {
+        "n": 17,
+        "min": 80.85,
+        "median": 82.34,
+        "max": 86.95
+      },
+      "b1_lt95_slow": {
+        "n": 38,
+        "min": 74.37,
+        "median": 76.95,
+        "max": 88.13
+      },
+      "b1_lt95_fastani": {
+        "n": 38,
+        "min": 76.48,
+        "median": 78.41,
+        "max": 85.75
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 0,
+      "cg_sel_D": 6,
+      "cg_sel_E": 4,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 3,
+      "cg_slow": {
+        "n": 10,
+        "min": 76.64,
+        "median": 78.98,
+        "max": 83.08
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 75.9,
+        "median": 77.13,
+        "max": 80.2
+      },
+      "tier_C_asm": 0,
+      "tier_C_genera": 0,
+      "tier_D_asm": 1557,
+      "tier_D_genera": 6,
+      "tier_E_asm": 8,
+      "tier_E_genera": 4,
+      "tier_F_phylum_asm": 3,
+      "first_tier_ge5_genera": "D",
+      "first_tier_ge5_asm": "D"
+    },
+    {
+      "class_name": "Chlamydiia",
+      "target_species": "Chlamydia psittaci",
+      "b1_pool_asm": 419,
+      "b1_pool_sp": 16,
+      "b1_scouted_sp": 16,
+      "b1_ge95_sp": 1,
+      "b1_ge95_asm": 1,
+      "b1_lt95_sp": 15,
+      "b1_lt95_asm": 418,
+      "b1_90_95_sp": 2,
+      "b1_90_95_asm": 18,
+      "b1_82_90_sp": 4,
+      "b1_82_90_asm": 12,
+      "b1_lt82_und_sp": 9,
+      "b1_lt82_und_asm": 388,
+      "b1_lt95_skani_det": 8,
+      "b1_lt95_skani_af15": 6,
+      "b1_lt95_skani": {
+        "n": 8,
+        "min": 80.75,
+        "median": 83.38,
+        "max": 94.0
+      },
+      "b1_lt95_slow": {
+        "n": 15,
+        "min": 73.43,
+        "median": 76.61,
+        "max": 94.37
+      },
+      "b1_lt95_fastani": {
+        "n": 15,
+        "min": 77.32,
+        "median": 78.23,
+        "max": 93.7
+      },
+      "cg_n_scouted": 2,
+      "cg_sel_C": 1,
+      "cg_sel_D": 0,
+      "cg_sel_E": 1,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 2,
+      "cg_slow_af1_det": 1,
+      "cg_slow": {
+        "n": 2,
+        "min": 76.53,
+        "median": 79.62,
+        "max": 82.72
+      },
+      "cg_fastani_det": 2,
+      "cg_fastani": {
+        "n": 2,
+        "min": 77.98,
+        "median": 79.42,
+        "max": 80.85
+      },
+      "tier_C_asm": 5,
+      "tier_C_genera": 1,
+      "tier_D_asm": 0,
+      "tier_D_genera": 0,
+      "tier_E_asm": 1,
+      "tier_E_genera": 1,
+      "tier_F_phylum_asm": 0,
+      "first_tier_ge5_genera": "none",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Fusobacteriia",
+      "target_species": "Fusobacterium animalis",
+      "b1_pool_asm": 204,
+      "b1_pool_sp": 15,
+      "b1_scouted_sp": 15,
+      "b1_ge95_sp": 1,
+      "b1_ge95_asm": 82,
+      "b1_lt95_sp": 14,
+      "b1_lt95_asm": 122,
+      "b1_90_95_sp": 5,
+      "b1_90_95_asm": 80,
+      "b1_82_90_sp": 6,
+      "b1_82_90_asm": 27,
+      "b1_lt82_und_sp": 3,
+      "b1_lt82_und_asm": 15,
+      "b1_lt95_skani_det": 11,
+      "b1_lt95_skani_af15": 9,
+      "b1_lt95_skani": {
+        "n": 11,
+        "min": 82.27,
+        "median": 89.52,
+        "max": 93.07
+      },
+      "b1_lt95_slow": {
+        "n": 14,
+        "min": 75.04,
+        "median": 87.34,
+        "max": 93.22
+      },
+      "b1_lt95_fastani": {
+        "n": 14,
+        "min": 77.45,
+        "median": 87.3,
+        "max": 93.24
+      },
+      "cg_n_scouted": 6,
+      "cg_sel_C": 3,
+      "cg_sel_D": 3,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 6,
+      "cg_slow_af1_det": 6,
+      "cg_slow": {
+        "n": 6,
+        "min": 76.45,
+        "median": 77.16,
+        "max": 79.01
+      },
+      "cg_fastani_det": 6,
+      "cg_fastani": {
+        "n": 6,
+        "min": 75.42,
+        "median": 76.72,
+        "max": 77.15
+      },
+      "tier_C_asm": 10,
+      "tier_C_genera": 3,
+      "tier_D_asm": 16,
+      "tier_D_genera": 3,
+      "tier_E_asm": 0,
+      "tier_E_genera": 0,
+      "tier_F_phylum_asm": 0,
+      "first_tier_ge5_genera": "none",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Mollicutes",
+      "target_species": "Mycoplasmopsis bovis",
+      "b1_pool_asm": 145,
+      "b1_pool_sp": 33,
+      "b1_scouted_sp": 33,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 33,
+      "b1_lt95_asm": 145,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 1,
+      "b1_82_90_asm": 11,
+      "b1_lt82_und_sp": 32,
+      "b1_lt82_und_asm": 134,
+      "b1_lt95_skani_det": 1,
+      "b1_lt95_skani_af15": 1,
+      "b1_lt95_skani": {
+        "n": 1,
+        "min": 84.83,
+        "median": 84.83,
+        "max": 84.83
+      },
+      "b1_lt95_slow": {
+        "n": 33,
+        "min": 73.38,
+        "median": 77.54,
+        "max": 85.53
+      },
+      "b1_lt95_fastani": {
+        "n": 33,
+        "min": 76.68,
+        "median": 78.03,
+        "max": 84.03
+      },
+      "cg_n_scouted": 5,
+      "cg_sel_C": 2,
+      "cg_sel_D": 3,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 4,
+      "cg_slow_af1_det": 1,
+      "cg_slow": {
+        "n": 4,
+        "min": 74.86,
+        "median": 75.96,
+        "max": 81.67
+      },
+      "cg_fastani_det": 5,
+      "cg_fastani": {
+        "n": 5,
+        "min": 75.62,
+        "median": 77.06,
+        "max": 77.62
+      },
+      "tier_C_asm": 191,
+      "tier_C_genera": 2,
+      "tier_D_asm": 444,
+      "tier_D_genera": 3,
+      "tier_E_asm": 0,
+      "tier_E_genera": 0,
+      "tier_F_phylum_asm": 252,
+      "first_tier_ge5_genera": "none",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Alphaproteobacteria",
+      "target_species": "Brucella melitensis",
+      "b1_pool_asm": 140,
+      "b1_pool_sp": 9,
+      "b1_scouted_sp": 9,
+      "b1_ge95_sp": 9,
+      "b1_ge95_asm": 140,
+      "b1_lt95_sp": 0,
+      "b1_lt95_asm": 0,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 0,
+      "b1_82_90_asm": 0,
+      "b1_lt82_und_sp": 0,
+      "b1_lt82_und_asm": 0,
+      "b1_lt95_skani_det": 0,
+      "b1_lt95_skani_af15": 0,
+      "b1_lt95_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "b1_lt95_slow": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "b1_lt95_fastani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 1,
+      "cg_sel_D": 9,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 9,
+      "cg_slow": {
+        "n": 10,
+        "min": 73.23,
+        "median": 74.56,
+        "max": 76.31
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.32,
+        "median": 76.89,
+        "max": 78.05
+      },
+      "tier_C_asm": 4,
+      "tier_C_genera": 1,
+      "tier_D_asm": 61,
+      "tier_D_genera": 29,
+      "tier_E_asm": 538,
+      "tier_E_genera": 136,
+      "tier_F_phylum_asm": 6765,
+      "first_tier_ge5_genera": "D",
+      "first_tier_ge5_asm": "D"
+    },
+    {
+      "class_name": "Betaproteobacteria",
+      "target_species": "Bordetella pertussis",
+      "b1_pool_asm": 236,
+      "b1_pool_sp": 10,
+      "b1_scouted_sp": 10,
+      "b1_ge95_sp": 3,
+      "b1_ge95_asm": 128,
+      "b1_lt95_sp": 7,
+      "b1_lt95_asm": 108,
+      "b1_90_95_sp": 0,
+      "b1_90_95_asm": 0,
+      "b1_82_90_sp": 4,
+      "b1_82_90_asm": 93,
+      "b1_lt82_und_sp": 3,
+      "b1_lt82_und_asm": 15,
+      "b1_lt95_skani_det": 7,
+      "b1_lt95_skani_af15": 0,
+      "b1_lt95_skani": {
+        "n": 7,
+        "min": 81.67,
+        "median": 82.15,
+        "max": 83.64
+      },
+      "b1_lt95_slow": {
+        "n": 7,
+        "min": 78.23,
+        "median": 80.97,
+        "max": 82.56
+      },
+      "b1_lt95_fastani": {
+        "n": 7,
+        "min": 79.86,
+        "median": 81.8,
+        "max": 82.51
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 8,
+      "cg_sel_D": 2,
+      "cg_sel_E": 0,
+      "cg_skani_det": 1,
+      "cg_skani_af1_det": 1,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 1,
+        "min": 80.66,
+        "median": 80.66,
+        "max": 80.66
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 9,
+      "cg_slow": {
+        "n": 10,
+        "min": 73.9,
+        "median": 75.02,
+        "max": 86.1
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 76.96,
+        "median": 77.32,
+        "max": 79.64
+      },
+      "tier_C_asm": 88,
+      "tier_C_genera": 8,
+      "tier_D_asm": 187,
+      "tier_D_genera": 45,
+      "tier_E_asm": 126,
+      "tier_E_genera": 53,
+      "tier_F_phylum_asm": 21688,
+      "first_tier_ge5_genera": "C",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Gammaproteobacteria",
+      "target_species": "Escherichia coli",
+      "b1_pool_asm": 174,
+      "b1_pool_sp": 4,
+      "b1_scouted_sp": 4,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 4,
+      "b1_lt95_asm": 174,
+      "b1_90_95_sp": 4,
+      "b1_90_95_asm": 174,
+      "b1_82_90_sp": 0,
+      "b1_82_90_asm": 0,
+      "b1_lt82_und_sp": 0,
+      "b1_lt82_und_asm": 0,
+      "b1_lt95_skani_det": 4,
+      "b1_lt95_skani_af15": 4,
+      "b1_lt95_skani": {
+        "n": 4,
+        "min": 90.02,
+        "median": 91.38,
+        "max": 92.76
+      },
+      "b1_lt95_slow": {
+        "n": 4,
+        "min": 90.2,
+        "median": 91.09,
+        "max": 93.04
+      },
+      "b1_lt95_fastani": {
+        "n": 4,
+        "min": 90.04,
+        "median": 91.09,
+        "max": 92.78
+      },
+      "cg_n_scouted": 10,
+      "cg_sel_C": 10,
+      "cg_sel_D": 0,
+      "cg_sel_E": 0,
+      "cg_skani_det": 10,
+      "cg_skani_af1_det": 10,
+      "cg_skani_af15_det": 1,
+      "cg_skani": {
+        "n": 10,
+        "min": 81.88,
+        "median": 82.36,
+        "max": 97.99
+      },
+      "cg_slow_det": 10,
+      "cg_slow_af1_det": 10,
+      "cg_slow": {
+        "n": 10,
+        "min": 76.81,
+        "median": 79.44,
+        "max": 97.54
+      },
+      "cg_fastani_det": 10,
+      "cg_fastani": {
+        "n": 10,
+        "min": 79.46,
+        "median": 80.68,
+        "max": 97.61
+      },
+      "tier_C_asm": 11612,
+      "tier_C_genera": 29,
+      "tier_D_asm": 2329,
+      "tier_D_genera": 36,
+      "tier_E_asm": 7862,
+      "tier_E_genera": 160,
+      "tier_F_phylum_asm": 3457,
+      "first_tier_ge5_genera": "C",
+      "first_tier_ge5_asm": "C"
+    },
+    {
+      "class_name": "Leptospiria",
+      "target_species": "Leptospira interrogans",
+      "b1_pool_asm": 63,
+      "b1_pool_sp": 15,
+      "b1_scouted_sp": 15,
+      "b1_ge95_sp": 0,
+      "b1_ge95_asm": 0,
+      "b1_lt95_sp": 15,
+      "b1_lt95_asm": 63,
+      "b1_90_95_sp": 1,
+      "b1_90_95_asm": 4,
+      "b1_82_90_sp": 1,
+      "b1_82_90_asm": 10,
+      "b1_lt82_und_sp": 13,
+      "b1_lt82_und_asm": 49,
+      "b1_lt95_skani_det": 8,
+      "b1_lt95_skani_af15": 2,
+      "b1_lt95_skani": {
+        "n": 8,
+        "min": 80.17,
+        "median": 80.58,
+        "max": 90.83
+      },
+      "b1_lt95_slow": {
+        "n": 15,
+        "min": 73.55,
+        "median": 78.39,
+        "max": 91.63
+      },
+      "b1_lt95_fastani": {
+        "n": 15,
+        "min": 76.21,
+        "median": 78.64,
+        "max": 90.7
+      },
+      "cg_n_scouted": 1,
+      "cg_sel_C": 1,
+      "cg_sel_D": 0,
+      "cg_sel_E": 0,
+      "cg_skani_det": 0,
+      "cg_skani_af1_det": 0,
+      "cg_skani_af15_det": 0,
+      "cg_skani": {
+        "n": 0,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "cg_slow_det": 1,
+      "cg_slow_af1_det": 0,
+      "cg_slow": {
+        "n": 1,
+        "min": 77.96,
+        "median": 77.96,
+        "max": 77.96
+      },
+      "cg_fastani_det": 1,
+      "cg_fastani": {
+        "n": 1,
+        "min": 81.96,
+        "median": 81.96,
+        "max": 81.96
+      },
+      "tier_C_asm": 1,
+      "tier_C_genera": 1,
+      "tier_D_asm": 0,
+      "tier_D_genera": 0,
+      "tier_E_asm": 0,
+      "tier_E_genera": 0,
+      "tier_F_phylum_asm": 10,
+      "first_tier_ge5_genera": "none",
+      "first_tier_ge5_asm": "none"
+    }
+  ]
+}

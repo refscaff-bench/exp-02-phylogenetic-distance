@@ -1,0 +1,246 @@
+{
+  "experiment": "exp-02-phylogenetic-distance",
+  "version": "1.0.0",
+  "seed": 42,
+  "core_framework_image": "ghcr.io/refscaff-bench/core-framework:1.0.1",
+  "core_framework_version": "1.0.1",
+  "related_exp01_dois": {
+    "software": "10.5281/zenodo.25602852",
+    "dataset": "10.5281/zenodo.25603106"
+  },
+  "design": {
+    "n_classes": 13,
+    "n_true_cross_species_classes": 12,
+    "clonal_genus_control": "Alphaproteobacteria (Brucella melitensis)",
+    "panel_size_k": 5,
+    "tiers": [
+      "SAME_SP",
+      "DIFF_SP"
+    ],
+    "scaffolders": [
+      "Medusa",
+      "Multi-CSAR",
+      "Ragout"
+    ],
+    "total_scaffolding_jobs": 78,
+    "success_jobs": 72,
+    "failed_jobs": 6,
+    "quast_rows": 124
+  },
+  "tool_versions": {
+    "python": "3.11.15",
+    "scipy": "1.17.1",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "matplotlib": "3.10.9",
+    "skani": "skani 0.3.2",
+    "fastANI": "version 1.34"
+  },
+  "host_path_audit": "clean",
+  "files_sha256": {
+    "CITATION.cff": {
+      "bytes": 1129,
+      "sha256": "c86160f3c47525d30d64c0ef19ba89ef09514f4362a4a9dee9c511764112f8eb"
+    },
+    "LICENSE": {
+      "bytes": 1073,
+      "sha256": "493cb7af9bb9e9a3e9d588af5e40ca64a2df02f4d4f0c7090061d5a841fa5686"
+    },
+    "README.md": {
+      "bytes": 9846,
+      "sha256": "1ec116921f327773bd11bd768a265e762f6d37f32b5347cd99f08fbaa1dbcb69"
+    },
+    "config/03_scaffolding/config.yaml": {
+      "bytes": 1200,
+      "sha256": "4a5f0e8dc044d7ff076653673da8b401d67188aa603bfbfd9b05ef2471f87874"
+    },
+    "config/03_scaffolding/samples.tsv": {
+      "bytes": 3933,
+      "sha256": "61a0d0b42332c160d553e4f971fe85dc19da0e0c326c72fe9b4d40f01ddb8ef7"
+    },
+    "config/03_scaffolding/smoke_config.yaml": {
+      "bytes": 1204,
+      "sha256": "338ad8b3b9e83deda0a81cdae39249990242dcb755838a522baca83d220f1877"
+    },
+    "config/03_scaffolding/smoke_samples.tsv": {
+      "bytes": 341,
+      "sha256": "d821bdef37d9f27a64226a904ea1dc8a2eed8c7fde1669e71406f6a01feb5ca6"
+    },
+    "docs/METHODOLOGY.md": {
+      "bytes": 13165,
+      "sha256": "301571f9ea17990aca1e311b0b038d14a0774a49261f7abb37f72346aea3eafd"
+    },
+    "notebooks/01_cohort_and_phylogenetic_panels.ipynb": {
+      "bytes": 1426963,
+      "sha256": "961fe35dc97bb9a84aa5ead4b02a22e2ac4622ed34c8281107930e35278f2ce0"
+    },
+    "notebooks/02_scaffolding_results_and_statistics.ipynb": {
+      "bytes": 4305547,
+      "sha256": "849df9c36d50dd00c92a509be6d6763223320b3be3781dc39f506335a53810a9"
+    },
+    "results/01_scout/candidate_pools_summary.tsv": {
+      "bytes": 2349,
+      "sha256": "6dd66c9a79e4299924c2b536c688cbfe6c9d1a70a3e33e6f6147159a3a41ab8e"
+    },
+    "results/01_scout/class_landscape_summary.tsv": {
+      "bytes": 2273,
+      "sha256": "d1c8177a3ffe85ce4e896432e7b179192e73faae03483b9c3cf566fb1788aba8"
+    },
+    "results/01_scout/scout_ani_table.tsv": {
+      "bytes": 102014,
+      "sha256": "201d11abfde312d0d3c358b96e2ea37d0c6a5d8cdf1dfe8de6c9baecc00ebe32"
+    },
+    "results/01_scout/scout_summary_report.json": {
+      "bytes": 32378,
+      "sha256": "f59b5098d890b82f5f5b1dfa990b554ac6c3abe7b6e98dad02f783d1d26702d1"
+    },
+    "results/01_scout/tier_B1_per_species_counts.tsv": {
+      "bytes": 19431,
+      "sha256": "18ae92e7069ffa417ae97b5545861911adb1826d59624c02c472439cfbcca9e6"
+    },
+    "results/02_panel_construction/anti_leakage_audit.tsv": {
+      "bytes": 1591,
+      "sha256": "74b4fbb3d8b935024e5899277ddcb538b9bcbf7e78c875898f4dd8bc9323f8f8"
+    },
+    "results/02_panel_construction/panel_manifest.tsv": {
+      "bytes": 67322,
+      "sha256": "dac0212dbdbc0f4ab63570de192bb408d7b249cd9243739bc73a21bfa01e8419"
+    },
+    "results/02_panel_construction/panel_summary_by_class_tier.tsv": {
+      "bytes": 5089,
+      "sha256": "ece2347ebb520e41202f8fadf5e06eed20503d67772c8d24468285f38dab12fe"
+    },
+    "results/02_panel_construction/provenance.json": {
+      "bytes": 4806,
+      "sha256": "d2fd797f2740bf2effe3a9bcee0a0c5200ca537cf0def496bb98f0e33865de5d"
+    },
+    "results/02_panel_construction/replacements_log.tsv": {
+      "bytes": 144,
+      "sha256": "bea2b77c32767dfeb0f956c6dc8137211d601f31f477925e5f357ced3ceffa19"
+    },
+    "results/03_scaffolding/summary_tables/failure_audit.tsv": {
+      "bytes": 43895,
+      "sha256": "a7da9a8cd6d92b4d246dd0bdb726934510a1da95d1f964a7a70a97ee3f4b4876"
+    },
+    "results/03_scaffolding/summary_tables/portal_export.json": {
+      "bytes": 111533,
+      "sha256": "f84ad9e18992404c68783ec468c6a84bc5c01ef5cce6f475a82304234a76e74c"
+    },
+    "results/03_scaffolding/summary_tables/quast_metrics.csv": {
+      "bytes": 16013,
+      "sha256": "2d56b7f425f95b774fa4ba3a24bd5646e35664ec2b3dea6e2b82822ee2fad4c8"
+    },
+    "results/03_scaffolding/summary_tables/quast_metrics.tsv": {
+      "bytes": 16013,
+      "sha256": "c85ccf6227dc3331ebf612637f66bf01d38b90b87f4c69b12d0e18bd93e2d18b"
+    },
+    "results/figures/fig01_phylogenetic_ani_landscape.pdf": {
+      "bytes": 51629,
+      "sha256": "b2f68fb40734f8898a7181b660f830607be2346d57220a871f67b78ef6d3b7c2"
+    },
+    "results/figures/fig01_phylogenetic_ani_landscape.png": {
+      "bytes": 483848,
+      "sha256": "b2080f2e0adf93f3833902ee5e663e31e0d7cacc5fa204a9d63839193bfaf11c"
+    },
+    "results/figures/fig02_ani_vs_aligned_fraction.pdf": {
+      "bytes": 48794,
+      "sha256": "d599e1e6f7e9445cff4a10c62066d59cb1bfeff733eddbcb0d2325d973ea1a09"
+    },
+    "results/figures/fig02_ani_vs_aligned_fraction.png": {
+      "bytes": 538710,
+      "sha256": "851877148283ba06494515b586b91ef6b5a93e73aa24685002a8fcab464b1052"
+    },
+    "results/figures/fig03_tier_shift_contiguity_misassemblies.pdf": {
+      "bytes": 61172,
+      "sha256": "a970aab5ed837e864fa6288be2869b7e176d5b65b69fc4eb8816f22f8937dcde"
+    },
+    "results/figures/fig03_tier_shift_contiguity_misassemblies.png": {
+      "bytes": 799073,
+      "sha256": "06e5e07fd540288478eb298e0ce9ae90ec22e11248ec6575cf9cc332515dec26"
+    },
+    "results/figures/fig04_failure_mode_taxonomy.pdf": {
+      "bytes": 53041,
+      "sha256": "04479e660b249b2bf064f697419f39e6153206d7aa6a9acfc70287633b710934"
+    },
+    "results/figures/fig04_failure_mode_taxonomy.png": {
+      "bytes": 898668,
+      "sha256": "2cde9f8e55ecf52f9eb17c9db0ad1660a9f084e78dc0d264d40931a9c1d00fe0"
+    },
+    "results/figures/fig05_per_class_heatmap.pdf": {
+      "bytes": 55534,
+      "sha256": "2ce70d6159df7b22d6ca1eb41fc7cd5635fc5245d47654a34e624451359745de"
+    },
+    "results/figures/fig05_per_class_heatmap.png": {
+      "bytes": 745754,
+      "sha256": "74392484ce3b5d724ce384f3e469f20b3fead117ccc5389754a4f3506770d5ca"
+    },
+    "results/figures/fig06_pareto_and_runtime.pdf": {
+      "bytes": 53266,
+      "sha256": "8843e0cb945d871589b73462ed254ca80e4bf4843dc9a9f715e6b689e5445f55"
+    },
+    "results/figures/fig06_pareto_and_runtime.png": {
+      "bytes": 697626,
+      "sha256": "381c9a39bc8adaf0973907116a80117854034e9441946afb5fd78b02413b5ce0"
+    },
+    "results/summary_tables/descriptive_summary.tsv": {
+      "bytes": 2300,
+      "sha256": "283fd8153bf474ca19d1839ca1190cd9b2d045c7d8465511cb1b6bc9f8a20a5c"
+    },
+    "results/summary_tables/friedman_cross_tool.tsv": {
+      "bytes": 1520,
+      "sha256": "4b4e6d5b1bb28030ffa3a2c109ee7319f4feb63d0c907ea97c717af77c68d2ea"
+    },
+    "results/summary_tables/master_benchmark_results.tsv": {
+      "bytes": 27985,
+      "sha256": "49e74ab4e609140b7612ee36d321b59565375be49479fe581545c20a63b6b40e"
+    },
+    "results/summary_tables/posthoc_cross_tool_wilcoxon.tsv": {
+      "bytes": 5931,
+      "sha256": "30937211962ce019929d34d9f08e8a58bcdc568174ec687ded9950cdc4c2096a"
+    },
+    "results/summary_tables/spearman_dose_response.tsv": {
+      "bytes": 10960,
+      "sha256": "1356e67ee57f89829372c1a23f87150444e45c8779b934a361e725174c758554"
+    },
+    "results/summary_tables/wilcoxon_tier_shift.tsv": {
+      "bytes": 5158,
+      "sha256": "7b9cada74eb3aa57ce77f632ebe305b0659ef697de7febf9bb663ad48be22e99"
+    },
+    "results/summary_tables/wilcoxon_vs_target_utility.tsv": {
+      "bytes": 5699,
+      "sha256": "a483b8d32d16dfa115a7bad0f1b4e1622f53e4de95d75ff873036b96a00de8bf"
+    },
+    "scripts/01_scout/scout_phylogenetic_landscape.py": {
+      "bytes": 64897,
+      "sha256": "88818dd95f2455cd342150890f8f51ea90be6fcbaeafb5b930dd4ed0f369713f"
+    },
+    "scripts/02_panel_construction/build_exp02_panels.py": {
+      "bytes": 66080,
+      "sha256": "b4ada14b6e9b9ad2f0242bed87b060edc437bcd9b7e34226b73b7a634dafbd0c"
+    },
+    "scripts/02_panel_construction/plot_panel_landscape.py": {
+      "bytes": 17122,
+      "sha256": "f5cafab08bca1df9fac2bbe1c00be312313225bf356d3f33b814a59806da7d9a"
+    },
+    "scripts/03_scaffolding/prepare_scaffolding_configs.py": {
+      "bytes": 4735,
+      "sha256": "4ccac9488774403a51208ef70245b7be4ab6413b0e775e317e1f8aa85905b3a4"
+    },
+    "scripts/03_scaffolding/run_exp02_udocker.sh": {
+      "bytes": 6363,
+      "sha256": "4a9854b41e3d56e95877a98bd14f9833c01d6d43c7e98277a04f931db54916e8"
+    },
+    "scripts/04_analysis/generate_provenance.py": {
+      "bytes": 4081,
+      "sha256": "12e32af7d214eba5dfe76ba48d30e05909e6087ff64395b081f00fbf3c679251"
+    },
+    "scripts/04_analysis/plot_scaffolding_results.py": {
+      "bytes": 55732,
+      "sha256": "06e0874407ba4a798a5155e54de08a1c37b3caf98115680ed45449a3be3df0ff"
+    },
+    "scripts/04_analysis/run_statistical_analysis.py": {
+      "bytes": 19476,
+      "sha256": "a8331b570c2a928f0bdf3f80477f4c253167c427f86d626dab829f116721beba"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+phylum	class_name	family_name	genus_name	target_species	base_accession	exp01_clean_pool_A	tier_A_asm	tier_A_delta_vs_exp01	tier_B1_asm	tier_B1_species	tier_B2_unnamed_asm	tier_B2_unnamed_species	tier_C_asm	tier_C_species	tier_C_genera	tier_D_asm	tier_D_species	tier_D_genera	tier_E_asm	tier_E_species	tier_E_genera	tier_F_phylum_asm	tier_F_phylum_species	tier_F_phylum_genera
+Actinomycetota	Actinomycetes	Mycobacteriaceae	Mycobacterium	Mycobacterium tuberculosis	GCA_000934325	623	623	0	159	30	20	20	183	34	4	184	69	12	770	437	114	53	25	19
+Bacillota	Bacilli	Staphylococcaceae	Staphylococcus	Staphylococcus aureus	GCA_030342405	3947	3947	0	1110	55	36	36	153	21	5	1168	118	49	5404	291	45	893	293	176
+Bacillota	Clostridia	Clostridiaceae	Clostridium	Clostridium perfringens	GCA_020819895	343	343	0	158	25	32	30	8	8	5	163	92	59	611	131	77	11559	525	168
+Bacteroidota	Bacteroidia	Bacteroidaceae	Bacteroides	Bacteroides fragilis	GCA_000724665	130	130	0	151	27	6	6	32	4	1	90	29	13	9	9	7	613	347	105
+Bacteroidota	Flavobacteriia	Weeksellaceae	Elizabethkingia	Elizabethkingia anophelis	GCA_031101875	113	113	0	20	4	2	2	95	45	6	372	214	71	0	0	0	467	197	78
+Campylobacterota	Epsilonproteobacteria	Campylobacteraceae	Campylobacter	Campylobacter jejuni	GCA_005316665	718	718	0	396	38	30	25	0	0	0	1557	38	6	8	8	4	3	3	3
+Chlamydiota	Chlamydiia	Chlamydiaceae	Chlamydia	Chlamydia psittaci	GCA_002844715	34	34	0	419	16	2	2	5	2	1	0	0	0	1	1	1	0	0	0
+Fusobacteriota	Fusobacteriia	Fusobacteriaceae	Fusobacterium	Fusobacterium animalis	GCA_000158275	65	65	0	204	15	1	1	10	3	3	16	11	3	0	0	0	0	0	0
+Mycoplasmatota	Mollicutes	Metamycoplasmataceae	Mycoplasmopsis	Mycoplasmopsis bovis	GCA_009156025	251	251	0	145	33	0	0	191	27	2	444	9	3	0	0	0	252	92	6
+Pseudomonadota	Alphaproteobacteria	Brucellaceae	Brucella	Brucella melitensis	GCA_052976585	116	116	0	140	9	17	17	4	2	1	61	47	29	538	319	136	6765	754	310
+Pseudomonadota	Betaproteobacteria	Alcaligenaceae	Bordetella	Bordetella pertussis	GCA_050359825	330	330	0	236	10	3	3	88	19	8	187	101	45	126	92	53	21688	1649	482
+Pseudomonadota	Gammaproteobacteria	Enterobacteriaceae	Escherichia	Escherichia coli	GCA_018499805	8204	8204	0	174	4	11	11	11612	127	29	2329	209	36	7862	915	160	3457	773	310
+Spirochaetota	Leptospiria	Leptospiraceae	Leptospira	Leptospira interrogans	GCA_002370075	63	63	0	63	15	2	2	1	1	1	0	0	0	0	0	0	10	10	8

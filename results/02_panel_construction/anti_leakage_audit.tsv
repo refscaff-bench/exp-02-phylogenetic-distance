@@ -1,0 +1,14 @@
+class_name	target_species	target_base_accession	excluded_paired_bases	excluded_bioprojects	excluded_biosamples	n_same_sp_checked	n_diff_sp_checked	base_acc_leaks	mirror_leaks	bioproject_leaks	biosample_leaks	total_leaks
+Actinomycetes	Mycobacterium tuberculosis	GCA_000934325	GCF_000934325	PRJNA273066	SAMN03288261	5	5	0	0	0	0	0
+Bacilli	Staphylococcus aureus	GCA_030342405	GCF_030342405	PRJNA978117	SAMN35751024	5	5	0	0	0	0	0
+Clostridia	Clostridium perfringens	GCA_020819895	GCF_020819895	PRJNA776833	SAMN22819210	5	5	0	0	0	0	0
+Bacteroidia	Bacteroides fragilis	GCA_000724665	GCF_000724665	PRJNA244944	SAMN02730071	5	5	0	0	0	0	0
+Flavobacteriia	Elizabethkingia anophelis	GCA_031101875	GCF_031101875	PRJNA288601,PRJNA812595	SAMN36843060	5	5	0	0	0	0	0
+Epsilonproteobacteria	Campylobacter jejuni	GCA_005316665	GCF_005316665	PRJNA239251	SAMN07504896	5	5	0	0	0	0	0
+Chlamydiia	Chlamydia psittaci	GCA_002844715	GCF_002844715	PRJNA422301	SAMN08166442	5	5	0	0	0	0	0
+Fusobacteriia	Fusobacterium animalis	GCA_000158275	GCF_000158275	PRJNA32483	SAMN02463711	5	5	0	0	0	0	0
+Mollicutes	Mycoplasmopsis bovis	GCA_009156025	GCF_009156025	PRJNA556134	SAMN12340981	5	5	0	0	0	0	0
+Alphaproteobacteria	Brucella melitensis	GCA_052976585	GCF_052976585	PRJNA1335763	SAMN52019611	5	5	0	0	0	0	0
+Betaproteobacteria	Bordetella pertussis	GCA_050359825	GCF_050359825	PRJNA279196	SAMN12523761	5	5	0	0	0	0	0
+Gammaproteobacteria	Escherichia coli	GCA_018499805	GCF_018499805	PRJNA702614	SAMN19090730	5	5	0	0	0	0	0
+Leptospiria	Leptospira interrogans	GCA_002370075	GCF_002370075	PRJNA393035	SAMN07313955	5	5	0	0	0	0	0

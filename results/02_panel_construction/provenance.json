@@ -1,0 +1,84 @@
+{
+  "experiment": "exp-02-phylogenetic-distance",
+  "phase": "",
+  "seed": 42,
+  "panel_size_k": 5,
+  "n_classes": 13,
+  "n_panels": 26,
+  "n_panel_genomes": 130,
+  "n_synonym_replacements": 0,
+  "timestamp_utc": "2026-12-24T16:31:59Z",
+  "tool_versions": {
+    "python": "3.11.15",
+    "skani": "skani 0.3.2",
+    "fastANI": "version 1.34"
+  },
+  "exp01_ref05_parity_12_of_13": true,
+  "bacteroidia_div1_accessions": [
+    "GCA_016864615.1",
+    "GCA_021359585.1",
+    "GCA_000724815.2",
+    "GCA_000710365.3",
+    "GCA_030944245.1"
+  ],
+  "clonal_genus_control_class": "Alphaproteobacteria",
+  "excluded_synonym_species_taxids": {
+    "Actinomycetes": [
+      78331,
+      1305738
+    ],
+    "Bacteroidia": [
+      2763023
+    ],
+    "Betaproteobacteria": [
+      518,
+      519,
+      463024
+    ],
+    "Chlamydiia": [
+      344886
+    ],
+    "Fusobacteriia": [
+      851
+    ]
+  },
+  "scripts_sha256": {
+    "scripts/02_panel_construction/build_exp02_panels.py": "004503e1355b472d6b4197b96f097fa12cfa9cf6bacfeafd123a50f12b980ed0"
+  },
+  "targets_sha256": {
+    "data/targets/draft/GCA_000934325.1.fna": "d93fbf58dc13ce51f93d9a26b14c6f0ef469b3c349674f527261017f99b6905a",
+    "data/targets/ground_truth/GCA_000934325.3.fna": "658a3fe30c4ae8a5b2dd1687239b61a782ce3cc56e620135f177639e80f73b66",
+    "data/targets/draft/GCA_030342405.1.fna": "8f989c28e0ff8c62b602f18e5dd7c4ae1eef72f0f3d56c7d5927522f7ba18dd7",
+    "data/targets/ground_truth/GCA_030342405.2.fna": "263a283804bd114132fc543d5daf87950f6b4e8b2e4e6c57203d3fa7ffe217d1",
+    "data/targets/draft/GCA_020819895.1.fna": "3ea4ab2a920d73bd85288bc35e024f8e6498358d7853c65f551bd2dcba60e016",
+    "data/targets/ground_truth/GCA_020819895.2.fna": "3122d5a0377a95c74020820a63ebc75c96c5e0bebfd63e410fedf2299b9b5a86",
+    "data/targets/draft/GCA_000724665.1.fna": "d7b0dffc22b1652be64100941e273f0d8029e3ead0cb4acac74d054805d7a7c2",
+    "data/targets/ground_truth/GCA_000724665.3.fna": "fd6f07186718bee3f911b0eeb638c7672b9c8f400ea29fa874b33eb5ff7cefcc",
+    "data/targets/draft/GCA_031101875.1.fna": "e85013e0bdbc57e116423ad2ef587fed01bdb71a05cc781558e899326c079c10",
+    "data/targets/ground_truth/GCA_031101875.3.fna": "9d86d78e8e1f5b5397eeb28142f6dcb2ba46b258ecf5a31ac0d6f6e476b491b9",
+    "data/targets/draft/GCA_005316665.1.fna": "77321f59095d4675477bcd50731c2e8eeba468f148432e1f9b6e9a2af496b788",
+    "data/targets/ground_truth/GCA_005316665.2.fna": "67ab0365b3c485f79e43ea7e6464843eb5c38d55519bfc72e1f879472b6b6858",
+    "data/targets/draft/GCA_002844715.1.fna": "d82c77567060a37e08c4bf4c644e13a14bcec550fdf63815aad5c3c48a41e8c2",
+    "data/targets/ground_truth/GCA_002844715.2.fna": "b4ca4e190132e0dc9b7b502853d5594dd4456fd31710540a0876990e62d4b2d1",
+    "data/targets/draft/GCA_000158275.1.fna": "06ef228ec04f7704d9c1d56a00f820187bae54f34562bbcef91276fcc5983cba",
+    "data/targets/ground_truth/GCA_000158275.2.fna": "f1d93664f6a78b27bbb88dd91998d872fe663342ae7ce3ff3878b51d5ba7d4b8",
+    "data/targets/draft/GCA_009156025.1.fna": "539de5ff81b5692eef2f1ebbbce7e04db9d64206fff5e61e13a2a3f5aa8581c3",
+    "data/targets/ground_truth/GCA_009156025.2.fna": "02d69de92d2596f6f68e03bfffff54f4d0a2bbafa38082a91929f707326526a9",
+    "data/targets/draft/GCA_052976585.1.fna": "7da28835d69f1d8db655c1d8936f089f1d984ad851c335221b60561fe564991a",
+    "data/targets/ground_truth/GCA_052976585.2.fna": "40cce8026bfd5bc9c99836e825349bb264224c065d99605bad4014f5e2a72fc6",
+    "data/targets/draft/GCA_050359825.1.fna": "db3fb13af063dcf4619575f016e47096d052ba1041343b37775b5196ac332ef0",
+    "data/targets/ground_truth/GCA_050359825.2.fna": "64ba9a113083dcba26130dff31c5b1bf9cc5cefd99bc130ac55b79a3799c7479",
+    "data/targets/draft/GCA_018499805.1.fna": "b35e314c25b40468fb617b4f345ab0b6e0122d6a8cb90bac9d1144c148ccde39",
+    "data/targets/ground_truth/GCA_018499805.2.fna": "67f3f9855d10b593862f3da9387f60c519bc79db1cfd4e51ad80da248ec0acfc",
+    "data/targets/draft/GCA_002370075.1.fna": "6d1306b2c7371d0f2e78140bff0002a113de380f02e576539ec5c28fb035f312",
+    "data/targets/ground_truth/GCA_002370075.2.fna": "a7d184fa4e8e4a0f3f604e3792d8a9617c8d6f28b4b4a105d56d3ebae54daa39"
+  },
+  "manifests_sha256": {
+    "data/targets/verified_13_targets.tsv": "305b9ca9180bceed32d0e26f972935f05efc53a168f377c90503439e18d258d4",
+    "results/02_panel_construction/panel_manifest.tsv": "dac0212dbdbc0f4ab63570de192bb408d7b249cd9243739bc73a21bfa01e8419",
+    "results/02_panel_construction/panel_summary_by_class_tier.tsv": "ece2347ebb520e41202f8fadf5e06eed20503d67772c8d24468285f38dab12fe",
+    "results/02_panel_construction/anti_leakage_audit.tsv": "74b4fbb3d8b935024e5899277ddcb538b9bcbf7e78c875898f4dd8bc9323f8f8",
+    "results/02_panel_construction/replacements_log.tsv": "bea2b77c32767dfeb0f956c6dc8137211d601f31f477925e5f357ced3ceffa19"
+  },
+  "host_path_audit": "clean"
+}

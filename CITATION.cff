@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark dataset, please cite this repository and the archived data record."
+title: "RefScaff-Bench Experiment 02: Phylogenetic Distance and Species-Boundary Scaffolding Benchmark"
+type: software
+version: "1.0.0"
+date-released: "2026-12-25"
+abstract: >-
+  Reproducible benchmark comparing paired same-species (SAME_SP) and congeneric
+  cross-species (DIFF_SP) reference panels at fixed size k = 5 across 13
+  bacterial Classes and 9 Phyla, evaluated with MeDuSa, Multi-CSAR, and Ragout
+  v2.3 under default parameters inside frozen RefScaff-Bench core-framework
+  v1.0.1.
+authors:
+  - family-names: "Golech"
+    given-names: "Sina Berk"
+    affiliation: "Center for Bioinformatics, Saarland University"
+repository-code: "https://github.com/refscaff-bench/exp-02-phylogenetic-distance"
+url: "https://refscaff-bench.github.io/projects/exp-02/"
+license: MIT
+keywords:
+  - bioinformatics
+  - genome-assembly
+  - scaffolding
+  - reference-guided-scaffolding
+  - phylogenetic-distance
+  - average-nucleotide-identity
+  - bacterial-genomics
+  - benchmarking
+  - reproducibility
