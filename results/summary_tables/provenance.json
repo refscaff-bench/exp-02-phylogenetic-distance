@@ -39,16 +39,16 @@
   "host_path_audit": "clean",
   "files_sha256": {
     "CITATION.cff": {
-      "bytes": 1129,
-      "sha256": "c86160f3c47525d30d64c0ef19ba89ef09514f4362a4a9dee9c511764112f8eb"
+      "bytes": 1160,
+      "sha256": "8eb29675ad0a6575facfcebb9a9fcbd917f53cf0f13792382c1287bb6d831acb"
     },
     "LICENSE": {
       "bytes": 1073,
       "sha256": "493cb7af9bb9e9a3e9d588af5e40ca64a2df02f4d4f0c7090061d5a841fa5686"
     },
     "README.md": {
-      "bytes": 9846,
-      "sha256": "1ec116921f327773bd11bd768a265e762f6d37f32b5347cd99f08fbaa1dbcb69"
+      "bytes": 9847,
+      "sha256": "e87d698166beb10c89b67c5e677672c2c89abc9494d903c279b7cbec32c1d840"
     },
     "config/03_scaffolding/config.yaml": {
       "bytes": 1200,

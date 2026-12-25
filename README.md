@@ -106,8 +106,8 @@ python3 scripts/04_analysis/generate_provenance.py
 
 Source code for release `v1.0.0` is licensed under the MIT License (`LICENSE`). Citation metadata is in `CITATION.cff`.
 
-- Software archive (Zenodo `v1.0.0`): pending release minting via GitHub-Zenodo integration (`https://github.com/refscaff-bench/exp-02-phylogenetic-distance`).
-- Dataset archive (Zenodo `v1.0.0`): pending release minting for staged FASTAs and raw scaffolding outputs.
+- Software archive (Zenodo `v1.0.0`): https://doi.org/10.5281/zenodo.25632940
+- Dataset archive (Zenodo `v1.0.0`): https://doi.org/10.5281/zenodo.25633190 (`exp-02-phylogenetic-distance-dataset-v1.0.0.tar.gz`, staged FASTAs, standardized scaffolds, and QUAST outputs).
 - All target and reference accessions are listed with SHA-256 digests in `results/02_panel_construction/panel_manifest.tsv` and `results/02_panel_construction/provenance.json`.
 - Checksums for tracked scripts, configs, summary tables, figures, notebooks, and docs are recorded in `results/summary_tables/provenance.json`.
 

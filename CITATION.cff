@@ -4,6 +4,7 @@ title: "RefScaff-Bench Experiment 02: Phylogenetic Distance and Species-Boundary
 type: software
 version: "1.0.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25632940"
 abstract: >-
   Reproducible benchmark comparing paired same-species (SAME_SP) and congeneric
   cross-species (DIFF_SP) reference panels at fixed size k = 5 across 13
